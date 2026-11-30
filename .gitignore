@@ -1,0 +1,7 @@
+build/
+*.o
+*.neo
+*.list
+.DS_Store
+__pycache__/
+memory.dump
